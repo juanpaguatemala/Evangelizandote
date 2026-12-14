@@ -1,0 +1,39 @@
+{
+  "name": "evangelizando-2027",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "node scripts/validar-contenido.mjs && next build",
+    "start": "next start",
+    "lint": "eslint",
+    "validar": "node scripts/validar-contenido.mjs",
+    "calendario": "node scripts/generar-calendario.mjs 2027",
+    "extraer": "python3 scripts/extraer-revista.py",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@fontsource-variable/inter": "^5.3.2",
+    "@fontsource/cormorant-garamond": "^5.3.1",
+    "@fontsource/eb-garamond": "^5.3.1",
+    "lucide-react": "^1.91.0",
+    "next": "16.5.1",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "server-only": "^0.0.1"
+  },
+  "devDependencies": {
+    "@tailwindcss/turbopack": "4.3.3",
+    "@types/node": "^20",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "eslint": "^10",
+    "eslint-config-next": "16.5.1",
+    "tailwindcss": "4.3.3",
+    "typescript": "^5"
+  },
+  "description": "EvangelizAndo 2027 · 365 días caminando con Cristo. Aplicación web católica (PWA) complemento de la revista mensual.",
+  "engines": {
+    "node": ">=20.9"
+  }
+}
