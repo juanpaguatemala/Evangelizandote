@@ -1,0 +1,77 @@
+{
+  "titulo": "Peregrinos de la fe",
+  "subtitulo": "Año Santo Jubilar Jacobeo 2027",
+  "estado": "provisional",
+  "avisoEditorial": "Los textos de esta sección son un borrador informativo preparado para la aplicación: no proceden de la revista y están pendientes de revisión editorial y doctrinal.",
+  "secciones": [
+    {
+      "id": "que-es",
+      "titulo": "¿Qué es el Año Santo Jacobeo?",
+      "parrafos": [
+        "El Año Santo Compostelano, o Año Jacobeo, se celebra cuando la fiesta del apóstol Santiago, el 25 de julio, cae en domingo. En 2027 el 25 de julio es domingo, y por eso este año es jubilar.",
+        "Durante el Año Santo la Catedral de Santiago de Compostela abre su Puerta Santa, y miles de peregrinos llegan hasta la tumba del apóstol para renovar su fe.",
+        "Las condiciones para recibir las gracias jubilares las establece la Iglesia. Consulta a tu parroquia o a la Archidiócesis de Santiago de Compostela."
+      ]
+    },
+    {
+      "id": "santiago",
+      "titulo": "El apóstol Santiago",
+      "parrafos": [
+        "Santiago, llamado «el Mayor», era hijo de Zebedeo y hermano del apóstol Juan. Era pescador en el lago de Galilea cuando Jesús lo llamó (Mt 4,21-22).",
+        "Fue testigo cercano de Jesús junto con Pedro y Juan: estuvo en la Transfiguración y en la oración del huerto. Jesús llamó a los dos hermanos «hijos del trueno» (Mc 3,17).",
+        "Fue el primero de los Doce en dar la vida por Cristo: el rey Herodes Agripa lo mandó matar en Jerusalén (Hch 12,2).",
+        "Según la tradición, predicó el Evangelio en Hispania, y sus restos fueron llevados a Galicia, donde se veneran en Compostela."
+      ]
+    },
+    {
+      "id": "camino",
+      "titulo": "El Camino de Santiago",
+      "parrafos": [
+        "En el siglo IX se descubrió en Galicia el sepulcro atribuido al apóstol. Desde entonces creció una de las grandes peregrinaciones de la cristiandad, junto con Roma y Jerusalén.",
+        "Hay muchos caminos: el Francés, el Portugués, el del Norte, el Primitivo y otros. Todos terminan ante el sepulcro del apóstol.",
+        "Más que una ruta, el Camino es una escuela de vida cristiana: sencillez, oración, fraternidad y perseverancia."
+      ]
+    },
+    {
+      "id": "espiritualidad",
+      "titulo": "Espiritualidad de la peregrinación",
+      "parrafos": [
+        "Peregrinar es salir de uno mismo para ir al encuentro de Dios. La Biblia está llena de caminantes: Abraham, el pueblo de Israel en el desierto, los magos de Oriente y los discípulos de Emaús.",
+        "No todos podrán viajar a Compostela, pero todos podemos hacer el camino interior: escuchar la Palabra cada día, convertir el corazón y servir al prójimo.",
+        "Esta aplicación te propone vivir 2027 como una peregrinación interior, día a día, con la Palabra, la oración y las obras."
+      ]
+    }
+  ],
+  "simbolos": [
+    { "nombre": "La concha o vieira", "icono": "shell", "texto": "Signo del peregrino a Compostela. Recuerda que todo lo recibimos de Dios y que la vida es un camino de regreso a Él." },
+    { "nombre": "El bordón", "icono": "footprints", "texto": "El bastón del caminante. Representa el apoyo de la fe en las dificultades." },
+    { "nombre": "La calabaza", "icono": "droplet", "texto": "Servía para llevar agua. Evoca la sed de Dios y la gracia que sostiene el camino." },
+    { "nombre": "La flecha amarilla", "icono": "arrow-right", "texto": "Señala la ruta en los caminos. Nos recuerda buscar las señales que Dios pone en nuestra vida." },
+    { "nombre": "La cruz de Santiago", "icono": "cross", "texto": "Cruz roja con forma de espada, asociada al apóstol y a su martirio." },
+    { "nombre": "La Puerta Santa", "icono": "door-open", "texto": "Se abre en los años santos. Es signo de Cristo, puerta de la salvación." }
+  ],
+  "etapas": [
+    { "mes": 1, "nombre": "Enero", "titulo": "Una peregrinación interior", "lema": "Dios nos llama a caminar", "texto": "Comenzamos un año de encuentro con Cristo. El Año Santo Jacobeo nos invita a redescubrir la fe como camino, a escuchar la Palabra y a convertir cada jornada en una oportunidad de amar.", "fuente": "Editorial de la revista, Tomo I" },
+    { "mes": 2, "nombre": "Febrero", "titulo": null, "lema": null, "texto": null, "fuente": null },
+    { "mes": 3, "nombre": "Marzo", "titulo": null, "lema": null, "texto": null, "fuente": null },
+    { "mes": 4, "nombre": "Abril", "titulo": null, "lema": null, "texto": null, "fuente": null },
+    { "mes": 5, "nombre": "Mayo", "titulo": null, "lema": null, "texto": null, "fuente": null },
+    { "mes": 6, "nombre": "Junio", "titulo": null, "lema": null, "texto": null, "fuente": null },
+    { "mes": 7, "nombre": "Julio", "titulo": null, "lema": null, "texto": null, "fuente": null },
+    { "mes": 8, "nombre": "Agosto", "titulo": null, "lema": null, "texto": null, "fuente": null },
+    { "mes": 9, "nombre": "Septiembre", "titulo": null, "lema": null, "texto": null, "fuente": null },
+    { "mes": 10, "nombre": "Octubre", "titulo": null, "lema": null, "texto": null, "fuente": null },
+    { "mes": 11, "nombre": "Noviembre", "titulo": null, "lema": null, "texto": null, "fuente": null },
+    { "mes": 12, "nombre": "Diciembre", "titulo": null, "lema": null, "texto": null, "fuente": null }
+  ],
+  "oracionPeregrino": {
+    "titulo": "Oración del peregrino",
+    "texto": null,
+    "nota": "Pendiente: la revista todavía no incluye la oración del peregrino. Se publicará cuando el equipo editorial entregue el texto aprobado."
+  },
+  "pasaporte": {
+    "titulo": "Pasaporte espiritual",
+    "descripcion": "Cada día que completas «Mi encuentro con Dios» recibes un sello. Es un recordatorio personal de tu camino.",
+    "aviso": "Este pasaporte digital es solo un registro personal. No es la Compostela oficial ni la credencial del peregrino, y no otorga indulgencias por sí mismo. Las condiciones para las gracias jubilares las establece la Iglesia."
+  }
+}
