@@ -1,0 +1,108 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --color-marian: #0b2850;
+  --color-marian-2: #173f70;
+  --color-gold: #b59452;
+  --color-gold-light: #e6ca8c;
+  --color-ivory: #faf7f0;
+  --color-ink: #252525;
+  --color-night: #071a33;
+  --color-night-2: #0d2545;
+
+  --color-lit-blanco: #efe6cf;
+  --color-lit-verde: #2f6b3f;
+  --color-lit-rojo: #a3242b;
+  --color-lit-morado: #5b2c6f;
+  --color-lit-rosa: #d88aa0;
+  --color-lit-negro: #222222;
+
+  --font-display: "Cormorant Garamond", "Georgia", serif;
+  --font-scripture: "EB Garamond", "Georgia", serif;
+  --font-sans: "Inter Variable", "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+
+  --animate-aparecer: aparecer 0.6s ease-out both;
+}
+
+@keyframes aparecer {
+  from { opacity: 0; transform: translateY(8px); }
+  to { opacity: 1; transform: none; }
+}
+
+:root {
+  --escala: 1;
+  color-scheme: light;
+}
+:root.dark {
+  color-scheme: dark;
+}
+
+html {
+  font-size: calc(100% * var(--escala));
+  -webkit-text-size-adjust: 100%;
+  scroll-behavior: smooth;
+}
+
+body {
+  @apply bg-ivory text-ink font-sans antialiased dark:bg-night dark:text-ivory/90;
+  min-height: 100dvh;
+}
+
+::selection {
+  background: color-mix(in srgb, var(--color-gold-light) 60%, transparent);
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-gold);
+  outline-offset: 3px;
+  border-radius: 4px;
+}
+
+.font-display {
+  font-variant-numeric: lining-nums proportional-nums;
+}
+
+/* Texto bíblico y editorial */
+.prosa-sagrada {
+  @apply font-scripture text-[1.125rem] leading-[1.75] text-ink/90 dark:text-ivory/85;
+  hyphens: auto;
+}
+.verso-num {
+  @apply mr-1 align-super font-sans text-[0.62em] font-semibold text-gold tabular-nums;
+}
+
+.etiqueta {
+  @apply font-sans text-[0.68rem] font-semibold uppercase tracking-[0.22em] text-gold;
+}
+
+.tarjeta {
+  @apply rounded-2xl border border-marian/10 bg-white/80 shadow-[0_1px_2px_rgba(11,40,80,0.04),0_8px_24px_-12px_rgba(11,40,80,0.18)] backdrop-blur-sm dark:border-white/10 dark:bg-night-2/80 dark:shadow-none;
+}
+
+.filete {
+  @apply h-px w-full bg-gradient-to-r from-transparent via-gold/50 to-transparent;
+}
+
+/* Modo lectura: oculta lo accesorio y amplía el texto */
+.modo-lectura [data-accesorio] {
+  display: none !important;
+}
+.modo-lectura .prosa-sagrada {
+  font-size: 1.25rem;
+  line-height: 1.85;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+@media print {
+  [data-accesorio], nav, header, footer { display: none !important; }
+  body { background: white; color: black; }
+}
