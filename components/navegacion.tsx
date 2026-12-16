@@ -2,7 +2,8 @@
 
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { useState } from "react";
+import { useEffect, useState } from "react";
+import { createPortal } from "react-dom";
 import {
   BookOpen, CalendarDays, Heart, Home, Library, Menu, NotebookPen, Route, Sparkles, UserRound, X, Trophy, Info,
 } from "lucide-react";
@@ -34,7 +35,19 @@ function activo(path: string, href: string) {
 export function Encabezado() {
   const path = usePathname();
   const [abierto, setAbierto] = useState(false);
+
+  // Bloquear el desplazamiento de fondo y cerrar con Escape mientras el menú está abierto
+  useEffect(() => {
+    if (!abierto) return;
+    const previo = document.body.style.overflow;
+    document.body.style.overflow = "hidden";
+    const tecla = (e: KeyboardEvent) => { if (e.key === "Escape") setAbierto(false); };
+    window.addEventListener("keydown", tecla);
+    return () => { document.body.style.overflow = previo; window.removeEventListener("keydown", tecla); };
+  }, [abierto]);
+
   return (
+    <>
     <header data-accesorio className="sticky top-0 z-40 border-b border-marian/10 bg-ivory/85 backdrop-blur-md dark:border-white/10 dark:bg-night/85">
       <div className="mx-auto flex h-16 max-w-6xl items-center justify-between gap-4 px-4 sm:px-6">
         <Logo />
@@ -63,10 +76,11 @@ export function Encabezado() {
           </button>
         </div>
       </div>
-      {abierto && (
+    </header>
+    {abierto && createPortal(
         <div className="fixed inset-0 z-50" role="dialog" aria-modal="true" aria-label="Menú">
           <button className="absolute inset-0 bg-night/50 backdrop-blur-sm" aria-label="Cerrar menú" onClick={() => setAbierto(false)} />
-          <div className="absolute right-0 top-0 flex h-full w-[min(22rem,88vw)] flex-col bg-ivory p-6 shadow-2xl animate-aparecer dark:bg-night-2">
+          <div className="absolute right-0 top-0 flex h-full w-[min(22rem,88vw)] flex-col overflow-y-auto bg-ivory p-6 pt-[max(1.5rem,env(safe-area-inset-top))] shadow-2xl animate-aparecer dark:bg-night-2">
             <div className="mb-6 flex items-center justify-between">
               <span className="etiqueta">365 días caminando con Cristo</span>
               <button onClick={() => setAbierto(false)} className="grid h-10 w-10 place-items-center rounded-full hover:bg-marian/5 dark:hover:bg-white/5" aria-label="Cerrar menú">
@@ -92,9 +106,10 @@ export function Encabezado() {
               Año Santo Jubilar Jacobeo 2027 · Guatemala
             </div>
           </div>
-        </div>
+        </div>,
+        document.body,
       )}
-    </header>
+    </>
   );
 }
 
